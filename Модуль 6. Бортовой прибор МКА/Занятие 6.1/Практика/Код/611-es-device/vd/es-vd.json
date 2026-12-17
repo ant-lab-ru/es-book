@@ -1,0 +1,12 @@
+{
+  "structs": {},
+  "params": [
+    "ro float temperature_c // температура, °C (BME280)",
+    "ro float pressure_pa // давление, Па (BME280)",
+    "ro float humidity_pct // относительная влажность, % (BME280)",
+    "ro bool sensor_valid // BME280 отвечает, измерения достоверны",
+    "rw uint16_t led_period_ms // период мигания светодиода, мс, 50..5000; телекоманда СБК",
+    "ro uint32_t tc_count // принято телекоманд с включения"
+  ],
+  "actions": []
+}
